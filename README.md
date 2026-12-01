@@ -1,10 +1,14 @@
-# QVDevice Release
+# QVDevice
 
 Windows virtual camera: screen capture, video files, live streams, OBS shared memory.
 
 ## Download
 
-Download [`QVDevice-Release.zip`](QVDevice-Release.zip), extract it, and run `VNewCam.exe`.
+Download the latest release from the [Releases page](https://github.com/fredliujq/QVDevice/releases/latest), or directly:
+
+[QVDevice-Release.zip](https://github.com/fredliujq/QVDevice/releases/download/v1.0.0/QVDevice-Release.zip)
+
+Extract the zip and run `VNewCam.exe`.
 
 ## Contents
 
