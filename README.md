@@ -122,4 +122,4 @@
 - 版本与更新说明：<http://47.77.220.154/download.html>
 - 邮箱 237921088@qq.com ｜ QQ 237921088 ｜ [联系我们](http://47.77.220.154/contact.html)
 
-> 本仓库只存放发布包与说明文档，不放源码。
+> GitHub 仓库 [`fredliujq/QVDevice`](https://github.com/fredliujq/QVDevice) 只存放发布包与说明文档，不放源码。

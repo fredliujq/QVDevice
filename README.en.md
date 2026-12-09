@@ -122,4 +122,4 @@ source ──► decode / encode (FFmpeg + hardware) ──► frame queue ─�
 - Version history: <http://47.77.220.154/download.html>
 - Email 237921088@qq.com ｜ QQ 237921088 ｜ [Contact](http://47.77.220.154/contact.html)
 
-> This repository hosts release packages and documentation only — no source code.
+> The GitHub repository [`fredliujq/QVDevice`](https://github.com/fredliujq/QVDevice) hosts release packages and documentation only — no source code.
